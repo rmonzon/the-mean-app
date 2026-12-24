@@ -111,6 +111,9 @@ footer { color: #3B1604; background: #FF7D33; }
 footer .setup { max-width: 60rem; font-size: clamp(2.6rem, 7vw, 6rem); }
 footer .stores { margin-top: 2rem; }
 footer .pill { background: #3B1604; }
+footer .fine { margin-top: 3rem; font-size: 1rem; }
+footer a { color: inherit; }
+footer a.pill { color: #fff; }
 
 @media (max-width: 860px) {
   .words { max-width: none; padding-top: clamp(1.75rem, 6svh, 4rem); }
