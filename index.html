@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Mean App: one mean phrase a day</title>
+<meta name="description" content="The opposite of encouragement. One mean phrase a day, coming soon to iPhone and Android.">
+<meta name="theme-color" content="#C3EEDC">
+<meta property="og:title" content="The Mean App">
+<meta property="og:description" content="One mean phrase a day. The opposite of encouragement.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rmonzon.github.io/the-mean-app/">
+<meta property="og:image" content="https://rmonzon.github.io/the-mean-app/img/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One mean phrase a day, beside a half-deflated balloon.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rmonzon.github.io/the-mean-app/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/BagelFatOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+  <section class="hero" id="top" data-mood="balloon">
+    <p class="name">The Mean App</p>
+
+    <div class="words" aria-live="polite">
+      <div id="intro">
+        <h1>One letdown a&nbsp;day.</h1>
+        <p class="sub">The Mean App is the opposite of encouragement: one mean phrase a day, delivered by a balloon that stopped trying.</p>
+      </div>
+      <div id="phrase" hidden>
+        <p class="from" id="from" hidden>Someone sent you this. They thought of you.</p>
+        <p class="setup" id="setup"></p>
+        <p class="sub" id="punchline"></p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="pill" id="reveal" type="button">Let me have it</button>
+      <a class="pill" id="explain" href="#how" hidden>What is this?</a>
+      <div class="stores" data-stores><p>Coming soon to iPhone and Android</p></div>
+    </div>
+
+    <button class="figure" id="figure" type="button" aria-label="Poke the character">
+      <img id="character" src="img/balloon.svg" width="390" height="360" alt="">
+    </button>
+  </section>
+
+  <section class="how" id="how">
+    <div>
+      <h2>How it goes.</h2>
+      <ol>
+        <li><h3>We tell you it’s ready.</h3><p>You get a notification at the time you pick. It won’t spoil the phrase. It may spoil the mood.</p></li>
+        <li><h3>You ask for it, somehow.</h3><p>The app greets you by name, says something unkind, and waits for you to tap.</p></li>
+        <li><h3>You regret asking.</h3><p>Send it to someone who deserves it, or keep it in your favorites. We won’t ask why.</p></li>
+      </ol>
+      <p class="aside">There are widgets too, so your Home Screen can join in.</p>
+    </div>
+    <div class="screens">
+      <img src="img/greeting.jpg" width="640" height="1391" loading="lazy" alt="The app’s daily greeting. It says: Good morning, Sam. We hope you slept badly. It lowers the bar.">
+      <img src="img/phrase.jpg" width="640" height="1391" loading="lazy" alt="A daily phrase in the app. It says: It’s the thought that counts. So have one.">
+    </div>
+  </section>
+
+  <section class="samples" aria-labelledby="samples-title">
+    <div class="lead">
+      <h2 id="samples-title">What you’re in for.</h2>
+      <p>Five characters, none of them impressed. Every phone gets the phrases in its own order, so your friends are let down separately.</p>
+    </div>
+    <div class="pen" id="pen">
+      <ul>
+        <li class="wide" data-mood="star"><p class="setup">You miss every shot you don’t take.</p><p>And most of the others.</p><img src="img/star.svg" width="390" height="360" draggable="false" alt=""></li>
+        <li data-mood="cupcake"><p class="setup">Make a wish.</p><p>Keep it realistic.</p><img src="img/cupcake.svg" width="390" height="360" draggable="false" alt=""></li>
+        <li data-mood="flower"><p class="setup">You’re still growing.</p><p>Unclear into what.</p><img src="img/flower.svg" width="390" height="360" draggable="false" alt=""></li>
+        <li data-mood="balloon"><p class="setup">Someone believes in you.</p><p>They’ve been wrong before.</p><img src="img/balloon.svg" width="390" height="360" draggable="false" alt=""></li>
+        <li class="wide" data-mood="trophy"><p class="setup">Second place is still a place.</p><p>So is the parking lot.</p><img src="img/trophy.svg" width="390" height="360" draggable="false" alt=""></li>
+      </ul>
+      <button class="pill" id="still" type="button" hidden>Hold still</button>
+    </div>
+  </section>
+
+  <section class="warning">
+    <h2>Fair warning.</h2>
+    <dl>
+      <div><dt>It’s for ages 16 and up.</dt><dd>Kids have plenty of time to find all this out.</dd></div>
+      <div><dt>It’s a joke.</dt><dd>None of the phrases is about you, so please don’t take them to heart.</dd></div>
+      <div><dt>It keeps to itself.</dt><dd>There’s no account. Your name and date of birth stay on your phone. We’re not that curious.</dd></div>
+      <div><dt>If you’re having a hard time,</dt><dd>skip the app and talk to someone you trust, or a helpline near you. We’re serious about this one.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p class="setup">You read to the end. Nobody asked you to.</p>
+  <div class="stores" data-stores><p>The Mean App is coming soon to iPhone and Android</p></div>
+</footer>
+
+<script src="script.js"></script>
+<script src="widgets.js"></script>
+</body>
+</html>
