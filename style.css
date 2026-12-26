@@ -36,7 +36,7 @@ section, footer { --side: clamp(1.5rem, 6vw, 6rem); padding: clamp(4rem, 10vw, 8
 h1 { font-size: clamp(3.75rem, min(10.5vw, 21svh), 10rem); line-height: .92; }
 .words .setup { font-size: clamp(2.9rem, min(7vw, 14svh), 6.75rem); line-height: .96; }
 .sub { max-width: 34rem; margin-top: 1.5rem; font-size: clamp(1.2rem, 1.9vw, 1.6rem); line-height: 1.4; }
-.from { margin-bottom: 1rem; }
+.from { margin-bottom: 1rem; text-wrap: balance; }
 
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 2rem; padding-bottom: 2rem; }
 .pill {
@@ -46,6 +46,14 @@ h1 { font-size: clamp(3.75rem, min(10.5vw, 21svh), 10rem); line-height: .92; }
 }
 .pill:active { transform: scale(.96); }
 .pill:disabled { cursor: default; opacity: .55; transform: none; }
+
+/* A shared phrase asks for one thing: get the app. */
+.waiting #intro, .waiting .actions { visibility: hidden; }
+.shared .actions { flex-direction: column; align-items: flex-start; gap: .75rem; }
+.shared .actions .pill { margin: .25rem 0; }
+.pitch { font: 400 clamp(1.4rem, 2.2vw, 1.9rem)/1.1 Bagel, ui-rounded, system-ui, sans-serif; }
+.pitch span { display: inline-block; }
+.more { font-weight: 700; color: inherit; text-underline-offset: .2em; }
 
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
 

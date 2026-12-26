@@ -70,7 +70,7 @@ if (stores.some(([, url]) => url)) {
   }
 }
 
-/** A link such as /?p=0042 opens on the phrase that someone shared. */
+/** A link such as /?p=0042 opens on the phrase that someone shared, then asks the visitor to get the app. */
 async function showShared(id) {
   const phrases = await (await fetch(PHRASES_URL, { signal: AbortSignal.timeout(4000) })).json();
   const phrase = phrases.find((each) => each.id === id);
@@ -78,12 +78,14 @@ async function showShared(id) {
   show(MOODS.includes(phrase.character) ? phrase.character : "balloon", phrase.setup, phrase.punchline);
   $("from").hidden = false;
   $("reveal").hidden = true;
+  $("pitch").hidden = false;
   $("explain").hidden = false;
+  $("top").classList.add("shared");
 }
 
 const shared = new URLSearchParams(location.search).get("p");
 const openNormally = () => { const index = savedSample(); if (index !== null) reveal(index); };
 if (shared) {
-  $("intro").style.visibility = "hidden"; // Keeps the usual headline from flashing by first.
-  showShared(shared).catch(openNormally).finally(() => { $("intro").style.visibility = ""; });
+  $("top").classList.add("waiting"); // Keeps the usual headline and button from flashing by first.
+  showShared(shared).catch(openNormally).finally(() => $("top").classList.remove("waiting"));
 } else openNormally();
